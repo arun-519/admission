@@ -1,0 +1,8 @@
+{
+  "name": "EduGate - College Admission Management Portal",
+  "description": "A comprehensive end-to-end platform for college admissions, scholarship applications, and education loan processing, featuring an integrated AI assistant powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

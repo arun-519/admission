@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campusly - College Admission Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slate: tailwind.colors.zinc,
+                        indigo: tailwind.colors.emerald,
+                        emerald: tailwind.colors.teal,
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif !important;
+            background-color: #09090b !important;
+            color: #fafafa;
+            background-image: radial-gradient(at 0% 0%, rgba(16, 185, 129, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(20, 184, 166, 0.15) 0px, transparent 50%);
+            min-height: 100vh;
+        }
+
+        /* Premium Glassmorphism Overrides */
+        .bg-white {
+            background-color: rgba(24, 24, 27, 0.6) !important;
+            backdrop-filter: blur(16px) !important;
+            -webkit-backdrop-filter: blur(16px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.08) !important;
+        }
+
+        .bg-slate-50 {
+            background-color: rgba(255, 255, 255, 0.03) !important;
+            border: 1px solid rgba(255, 255, 255, 0.02) !important;
+        }
+
+        .bg-slate-100 {
+            background-color: rgba(255, 255, 255, 0.05) !important;
+            border: 1px solid rgba(255, 255, 255, 0.04) !important;
+        }
+
+        /* Typography overrides to dark mode */
+        .text-slate-900 {
+            color: #ffffff !important;
+        }
+
+        .text-slate-700 {
+            color: #f4f4f5 !important;
+        }
+
+        .text-slate-600 {
+            color: #e4e4e7 !important;
+        }
+
+        .text-slate-500 {
+            color: #a1a1aa !important;
+        }
+
+        .text-slate-400 {
+            color: #71717a !important;
+        }
+
+        .text-slate-300 {
+            color: #52525b !important;
+        }
+
+        .border-slate-100,
+        .border-slate-200 {
+            border-color: rgba(255, 255, 255, 0.08) !important;
+        }
+
+        .shadow-sm,
+        .shadow-md,
+        .shadow-lg,
+        .shadow-xl,
+        .shadow-2xl {
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4) !important;
+        }
+
+        /* Input fields customization */
+        input,
+        select,
+        textarea {
+            background-color: rgba(24, 24, 27, 0.8) !important;
+            color: #ffffff !important;
+            border: 1px solid rgba(255, 255, 255, 0.12) !important;
+            transition: all 0.2s ease-in-out !important;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #10b981 !important;
+            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.15) !important;
+            outline: none !important;
+            background-color: rgba(39, 39, 39, 0.9) !important;
+        }
+
+        /* Gradients */
+        .bg-campusly-gradient {
+            background: linear-gradient(135deg, #10b981 0%, #14b8a6 100%) !important;
+        }
+
+        .text-campusly-gradient {
+            background: linear-gradient(135deg, #10b981 0%, #14b8a6 100%) !important;
+            -webkit-background-clip: text !important;
+            background-clip: text !important;
+            -webkit-text-fill-color: transparent !important;
+        }
+
+        /* Refine the extreme rounded corners to be sleeker */
+        .rounded-3xl,
+        .rounded-\[3rem\],
+        .rounded-\[2\.5rem\],
+        .rounded-\[4rem\] {
+            border-radius: 1.25rem !important;
+        }
+
+        .rounded-2xl {
+            border-radius: 1rem !important;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
